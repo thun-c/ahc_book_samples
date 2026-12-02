@@ -98,6 +98,8 @@ g++ -std=gnu++23 -I../ac-library -O2 src/07_euler_beam.cpp
 
 本リポジトリのコードは[MITライセンス](LICENSE)で公開しています。
 
+サンプルコードをC++以外の言語に翻訳する場合の扱いや、生成AIに翻訳させるためのプロンプト例は、[TRANSLATION.md](TRANSLATION.md)にまとめています。
+
 3章の差分更新ビームサーチライブラリ（`03_koutiku/src/lib/edge_beam.hpp`、および同ライブラリを含む`03_koutiku/src/07_euler_beam.cpp`〜`09_nohash.cpp`）は、eijirou氏の[差分更新ビームサーチライブラリ](https://eijirou-kyopro.hatenablog.com/entry/2024/02/01/115639)を、同氏の許諾を得て改変したものです。
 
 ### コンテストに提出する場合
